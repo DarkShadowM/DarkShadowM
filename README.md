@@ -5,7 +5,7 @@
 I build the parts of money movement that fail: timeouts, duplicate events, retries, reconciliation and safe changes to live databases.
 
 ### What I've worked on
-- **Boku** (carrier billing and wallets, about $12bn annual payment volume): Apple carrier billing, DANA (Indonesia) and M-Pesa (Kenya) integrations; idempotent Kafka consumers with retries and dead-letter topics; services on Kubernetes.
+- **Boku** (carrier billing and wallets, about $12bn annual payment volume): Apple carrier billing, DANA (Indonesia) and M-Pesa (Kenya) integrations; Spring Boot carrier-billing integrations for one-time and recurring payments, refunds and reversals, with idempotency-key handling and integration tests; Kafka consumers for payment and subscription events; services on Kubernetes.
 - **Biz2Credit**: rule-engine and workflow platform for lending decisions (Spring Boot microservices, MySQL, MongoDB, AWS S3 integration); mentored three junior engineers.
 - **Mindgate Solutions**: NPCI payment products (IMPS, UPI 2.0, NACH, e-Mandate) for banks including Bank of America, Citi and South Indian Bank; Spring Batch reconciliation pipelines; NPCI certification.
 - **Wissen Technology**: WealthScope wealth-management platform, regulated releases.
