@@ -12,6 +12,7 @@ I build the parts of money movement that fail: timeouts, duplicate events, retri
 
 ### Stack
 Java · Spring Boot 3 · Spring Data JPA / Hibernate · Spring Batch · Spring AI · Apache Kafka · RabbitMQ · MySQL · Oracle · MongoDB · Docker · Kubernetes · JUnit 5 / Mockito · GitLab CI · Jenkins
+
 Hands-on (DevOps bootcamp): AWS, Terraform, Kubernetes deployments, Jenkins CI/CD
 
 ### On GitHub
