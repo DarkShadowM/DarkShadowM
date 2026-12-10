@@ -22,5 +22,5 @@ Hands-on (DevOps bootcamp): AWS, Terraform, Kubernetes deployments, Jenkins CI/C
 
 ### Contact
 Open to senior backend roles: remote, on-site, contract, or relocation with visa sponsorship.
-[Portfolio](https://krishna-maurya.krishna-maurya0123.workers.dev) · [LinkedIn](https://www.linkedin.com/in/maurya-krishna)
+[Portfolio](https://krishnamaurya.scanoapp.com) · [LinkedIn](https://www.linkedin.com/in/maurya-krishna)
 
